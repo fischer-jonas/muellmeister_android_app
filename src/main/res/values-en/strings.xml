@@ -1,0 +1,523 @@
+<resources>
+    <string name="app_name">MüllMeister</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">MüllMeister</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Language</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_tonnen">Garbage cans</string>
+    <string name="menu_recycling">Recycling codes</string>
+    <string name="hello_blank_fragment">Welcome to MüllMeister!</string>
+    <string name="impressum">Imprint</string>
+
+    <string name="altkleider">Used Clothes</string>
+    <string name="batterien">Batteries</string>
+    <string name="bio">Organic waste</string>
+    <string name="elektro">Electrical waste</string>
+    <string name="gelb">Yellow garbage can/sack</string>
+    <string name="glas">Waste glass</string>
+    <string name="papier">Paper</string>
+    <string name="rest">Residual waste</string>
+    <string name="select_language">Select Language:</string>
+    <string name="save">Save</string>
+
+    <string name="impressum_text">Jonas Fischer
+\nJosephstraße 38
+\n44791 Bochum
+\n
+\nContact:
+\nE-Mail: joneli27 [at] aol.com
+\n
+\nAuthorized Representative:
+\nJonas Fischer
+\n
+\nVAT Identification Number:
+\nVAT ID: Not applicable
+        \n
+\nRegistry:
+\nRegister Court: Not applicable
+\nRegister Number: Not applicable
+\n
+\nI, Jonas Fischer, operator of the Müllmeister app, take the protection of your data seriously. In this privacy policy, I inform you about the personal data I collect through the use of my app, for what purpose, and how I use it.
+\n
+    \n
+\nCollected Data
+\nMy app does not collect any personal data. The only locally stored data are the EAN numbers of scanned barcodes.
+\n
+\nPurpose of Data Usage
+\nThe app does not use any personal data. It is used for identifying products and packaging.
+\n\nDisclosure to Third Parties
+\nThe app sends the scanned barcode via API request to https://opengtindb.org/ to initiate a database query for the product. This disclosure is solely for the purpose of product search.
+\n
+\nData Security
+\nThe app uses HTTPS encryption to ensure the security of transmitted data.
+\n
+    \nUsers Rights
+\nSince I do not collect any personal data, you do not have specific rights regarding this data. If you have any questions about the use of the app or the privacy policy, you can contact me at any time via email at joneli27 [at] aol.com.
+\n
+\nThis privacy policy applies only to the use of the Müllmeister app and not to the use of websites or services that may be accessed through links within the app.
+\n
+\nLast Updated: 01.04.2024</string>
+
+
+    <string name="altkleider_text">Before disposing of old clothes, there are several important points to consider to ensure that the clothing is properly recycled or reused. Here are some guidelines and tips for disposing of old clothes:
+
+    \n 1. Condition of the Clothing:
+    \n
+    \n-Clothes should be clean and dry before being placed in textile recycling bins. Avoid throwing in dirty or wet clothes, as this can complicate reuse or recycling.
+    \n 2. Separation from Other Materials:
+    \n
+    -Ensure that the old clothes are not mixed with other waste materials such as plastic or paper. Keep the old clothes separate to enable efficient processing.
+    \n 3. Packaging:
+    \n
+    \n-It is generally not necessary to pack old clothes in plastic bags before placing them in textile recycling bins. Loose clothing is sufficient.
+    \n 4. Accepted Clothing Items:
+    \n
+    \n-Textile recycling bins accept well-preserved items of all kinds, including pants, shirts, sweaters, shoes, jackets, coats, underwear, etc.
+    Accessories such as belts, bags, scarves, and gloves are usually allowed.
+    Bedding and towels can also be disposed of in textile recycling bins.
+    \n 5. Prohibited Items:
+
+    \n-Mattresses, carpets, and other bulky items should not be placed in textile recycling bins.
+    Dirty or damaged clothing that is no longer wearable should not be thrown into textile recycling bins.
+    Electronics, glass, metals, or other types of waste should also not be placed in textile recycling bins.
+    \n 6. Choosing Textile Recycling Bins:
+
+    \n-Be sure to choose the correct textile recycling bins. These are often located near recycling centers, supermarkets, or other public facilities.
+    \n 7. Local Rules and Regulations:
+
+    \n-It is important to adhere to local rules and regulations for disposing of old clothes. Some communities have specific requirements or collection days for textile recycling.
+    \n By following these guidelines, you can ensure that old clothes are disposed of efficiently and environmentally friendly. This supports clothing reuse and helps to conserve resources.
+
+    </string>
+    <string name="batterien_text">\n Batteries play an essential role in our daily lives, whether in our remote controls, watches, or electronic devices. However, when it comes to their disposal, it is important to do so in an environmentally friendly and safe manner. Batteries contain harmful chemicals such as mercury, lead, and cadmium, which can cause serious environmental pollution if not properly disposed of.
+
+    \n
+    \n What to consider when disposing of batteries?
+
+    \n
+    \n 1. Separating from other waste:
+    \n - Batteries should always be collected separately from other waste to avoid contamination and enable efficient recycling or disposal processes.
+
+    \n
+    \n 2. Battery collection points:
+    \n - Many stores and recycling centers offer special containers or collection points for used batteries. These should be used to ensure proper disposal.
+
+    \n
+    \n 3. Types of batteries:
+    \n - There are different types of batteries such as alkaline, lithium-ion, lead-acid, and NiMH batteries. It is important to know the battery type, as some require special treatment.
+
+    \n
+    \n 4. Labeling of batteries:
+    \n - Batteries should always be labeled with the recycling symbol. This indicates that they are intended for recycling purposes and should not end up in regular waste.
+
+    \n
+    \n 5. Fully discharged:
+    \n - Before disposing of batteries, they should be fully discharged. This minimizes the risk of fires or other issues during transportation and storage.
+
+    \n
+    \n 6. Do not throw in fire:
+    \n - Batteries should never be thrown in the fire, as this can release hazardous chemicals.
+
+    \n
+    \n What can go into battery collection containers?
+
+    \n
+    \n- AA, AAA, C, D, and 9-volt batteries
+    \n- Lithium-ion batteries (such as those in smartphones and laptops)
+    \n- Button cell batteries (such as those in watches)
+    \n- Lead-acid batteries (such as car batteries)
+
+    \n
+    \n What should not go into battery collection containers?
+
+    \n
+    \n- Damaged or leaking batteries
+    \n- Non-battery items (such as pens or coins)
+    \n- Rechargeable batteries unless the collection point explicitly accepts them
+
+    \n
+    \n By properly disposing of batteries, we can ensure that harmful chemicals do not enter the environment and that the valuable materials in the batteries can be reused. This is an important step towards a more sustainable future and the protection of our environment.
+    </string>
+    <string name="bio_text">
+    \n Organic waste, also known as bio waste, consists mainly of plant and animal waste. This includes kitchen waste such as fruit and vegetable scraps, coffee filters, eggshells, as well as garden waste such as grass clippings, leaves, and branches. Proper disposal of organic waste is important as it can be composted in special facilities to produce nutrient-rich soil.
+
+    \n
+    \n What to consider when disposing of organic waste?
+
+    \n
+    \n 1. Separation from other waste:
+    \n - Organic waste should be collected separately from general waste and other types of refuse. Many communities provide separate bins or composting bags for organic waste.
+
+    \n
+    \n 2. Compostable bags:
+    \n - Compostable bags can be used for collecting organic waste. These bags will break down along with the organic waste and can be processed in composting facilities.
+
+    \n
+    \n 3. What can go into the organic waste container?
+
+    \n
+    \n- Fruit and vegetable scraps
+    \n- Coffee filters and tea bags
+    \n- Eggshells
+    \n- Wilted flowers
+    \n- Grass clippings and leaves
+    \n- Small amounts of untreated wood
+    \n- Pet waste (only if allowed by the collection site)
+
+    \n 4. What should not go into the organic waste container?
+
+    \n
+    \n- Plastic or metal
+    \n- Glass
+    \n- Treated wood (such as painted or coated furniture)
+    \n- Animal carcasses (these should go to special animal body disposal facilities)
+
+    \n
+    \n 5. Odor control:
+    \n - To avoid unpleasant odors, it is advisable to empty the organic waste regularly and keep the container clean. Some communities also offer special organic waste bags with odor control.
+
+    \n
+    \n 6. Containers for organic waste:
+    \n - There are various types of containers for organic waste, from small bins for the kitchen to larger bins for the garden. Choose the container that best suits your needs.
+
+    \n
+    \n Benefits of proper organic waste disposal:
+
+    \n
+    \n- Reduction of overall waste volume
+    \n- Production of nutrient-rich soil through composting
+    \n- Relief of landfills and waste incineration plants
+    \n- Contribution to environmental protection and sustainable waste management
+
+    \n
+    \nBy properly disposing of organic waste, we can not only recycle valuable resources but also make a positive contribution to the environment and provide our gardens with natural, healthy soil.
+    </string>
+    <string name="elektro_text">
+    \n Electronic waste, also known as e-waste or electronic scrap, includes all non-functional or outdated electronic devices. This includes computers, mobile phones, televisions, household appliances, batteries, and much more. Proper disposal of electronic waste is crucial as these devices can often contain hazardous substances, and recycling is an environmentally friendly way to recover valuable resources.
+
+    \n
+    \n What to consider when disposing of electronic waste?
+
+    \n
+    \n 1. Separation from other waste:
+    \n- Electronic waste should always be collected separately from other types of waste. Many recycling centers or collection points offer special containers or drop-off points for electronic waste.
+
+    \n
+    \n 2. Type of electronic devices:
+    \n- There are various types of electronic devices that need to be disposed of differently. Large appliances such as refrigerators and washing machines often require special collection or disposal, while smaller devices like mobile phones and computers can often be directly dropped off.
+
+    \n
+    \n 3. Batteries and accumulators:
+    \n- Ensure that batteries and accumulators from electronic devices are removed before disposal. These should be disposed of separately as they can contain hazardous chemicals.
+
+    \n
+    \n 4. Recycling options:
+    \n- Many electronic devices can be recycled to recover valuable metals such as gold, silver, and copper. This helps conserve natural resources and reduces the need for new materials.
+
+    \n
+    \n 5. Reuse:
+    \n- Functional electronic devices can often be reused or repaired. Donating or selling to second-hand stores or online platforms is a great way to give electronic devices a new life.
+
+    \n
+    \n What can go into the electronic waste container?
+
+    \n
+    \n- Computers and laptops
+    \n- Mobile phones and tablets
+    \n- Televisions and monitors
+    \n- Household appliances such as microwaves, vacuum cleaners, mixers
+    \n- Batteries and accumulators
+    \n- Cables and chargers
+    \n- Electronic toys
+
+    \n
+    \n What should not go into the electronic waste container?
+
+    \n
+    \n- Fluorescent lamps and energy-saving lamps (these should be correctly disposed of as hazardous waste)
+    \n- Large household appliances such as refrigerators and washing machines (frequent collection or special disposal required)
+    \n- Flat screens and CRT monitors (may contain mercury and should be disposed of accordingly)
+
+    \n
+    \nBy properly disposing of electronic waste, we can recycle valuable resources and keep harmful substances out of the environment. It is important to be aware of how electronic waste should be disposed of to protect the environment and promote sustainable practices.
+    </string>
+    <string name="gelb_text">
+    \n The yellow bin or yellow bag is a special collection point for packaging materials made of plastic, metal, and composite materials. These materials are recycled to create new products and conserve resources. Proper disposal of packaging materials in the yellow bin is important to promote recycling and reduce environmental impact.
+
+    \n
+    \n What belongs in the yellow bin or yellow bag?
+
+    \n
+    \n- Plastic packaging such as films, bags, yogurt cups, plastic bottles
+    \n- Metal packaging such as tin cans, beverage cans, aluminum foil
+    \n- Composite packaging such as Tetra Paks for milk and juice
+
+    \n
+    \n What should not go in the yellow bin or yellow bag?
+
+    \n
+    \n- Glass packaging (belongs in the glass recycling container)
+    \n- Paper packaging (goes in the blue bin or paper recycling container)
+    \n- Organic waste (for the organic waste bin)
+    \n- Electrical appliances or electronic waste (proper disposal at recycling centers)
+
+    \n
+    \n What to consider when disposing in the yellow bin?
+
+    \n
+    \n- Packaging materials should be emptied and clean before going into the yellow bin or yellow bag.
+    \n- Bottles should be rinsed, and food residues should be removed from packaging.
+    \n- Rinse empty tin cans to avoid odor and pest infestation.
+    \n- Squeeze air out of plastic packaging to save space.
+
+    \n
+    \n Advantages of the yellow bin/yellow bag:
+
+    \n
+    \n- Recycling and reuse of packaging materials
+    \n- Conservation of natural resources by using recycled materials for new products
+    \n- Reduction of environmental impact and landfills
+
+    \n
+    \n The yellow bin or yellow bag is an important part of the recycling process for packaging materials. By proper disposal, we help preserve valuable resources and minimize environmental impact. It is important to correctly place packaging materials in the yellow bin to ensure they can be recycled and do not end up in the wrong bin.
+    </string>
+    <string name="glas_text">\n Old glass is one of the most commonly recycled materials and plays an important role in environmental protection. It includes glass packaging such as bottles and jars, which can be collected and recycled after use. Proper disposal of old glass is important as it contributes to sustainable resource utilization and reduces environmental impact.
+
+    \n
+    \n What to consider when disposing of old glass?\n
+
+    Separation by colors:\n
+    Old glass is often collected and separated by colors because different colors require different recycling processes. Green, brown, and white glass should be collected separately.\n
+    \n
+    Removing caps and labels:\n
+    Before disposing of old glass, caps and labels should be removed. Caps can be made of metal or plastic and should be disposed of separately.\n
+    \n
+    Rinsing glass containers:\n
+    Glass containers should be rinsed to remove food residues and avoid unpleasant odors.\n
+    \n
+    Shards or broken glass:\n
+    Shards or broken glass should not be thrown into the old glass container. They can damage other glass containers and endanger the safety of collectors. Instead, they should be securely packaged and disposed of as residual waste.\n
+    \n
+    Use old glass containers:\n
+    Many cities and municipalities provide special old glass containers for collecting old glass. These containers are often color-coded according to the type of glass.\n
+    \n
+    What can go in the old glass container?\n
+    Wine bottles\n
+    Beer bottles\n
+    Juice bottles\n
+    Canning jars\n
+    Glass containers for food such as jam and pickle jars\n
+    \n
+    What should not go in the old glass container?\n
+    Window glass or mirrors (these have a different composition and should not be mixed with old glass)\n
+    Porcelain or ceramic (these do not belong in the old glass container)\n
+    \n
+    Advantages of proper old glass disposal:\n
+    Conservation of natural resources through recycling\n
+    Reduction of environmental impact by reducing the production of new glass\n
+    Saving energy, as recycled glass requires less energy than producing new glass\n
+    \n
+    Proper disposal of old glass is a simple yet effective way to contribute to sustainability and environmental protection. By placing old glass in the correct containers and paying attention to color separation, we can make a positive contribution to the circular economy and conserve natural resources.
+    </string>
+    <string name="papier_text">
+    \n Paper waste is one of the most common types of waste in our households and offices. It includes newspapers, magazines, cardboard, packaging, office paper, and much more. Proper disposal of paper waste is important to conserve resources, protect the environment, and reduce paper production.
+
+    \n
+    \n What to consider when disposing of paper waste?\n
+
+    Separation by types:\n
+    Paper waste should be separated into different types to improve recyclability. Newspapers and magazines should be collected separately from cardboard and office paper.\n
+    \n
+    Removing contaminants:\n
+    Before disposing of paper waste, it should be cleared of any contaminants. This means removing plastic parts, metal clips, or other non-paper materials.\n
+    \n
+    Compacting or shredding:\n
+    To optimize space and facilitate transport, paper waste can be compacted or shredded. This also aids in the recycling process.
+    \n4. Removing packaging materials:\n
+
+    Packaging materials such as plastic or Styrofoam should be removed from the paper waste and disposed of separately.\n
+    \n
+    What can go in the paper waste?\n
+    \n- Newspapers and magazines\n- Cardboard (broken down)\n- Office paper (without plastic coating)\n- Packaging paper (without contaminants)\n- Writing paper\n
+    \nWhat should not go in the paper waste?\n
+    \n- Plastic or plastics\n- Metal parts (like paper clips or staples)\n- Food packaging (with plastic coating)\n- Wax paper or coated paper\n
+    \n Advantages of proper paper waste disposal:\n
+    \n- Recycling paper saves energy and reduces the need for new pulp.\n- Protection of forests, as fewer trees need to be cut down for paper production.\n- Reduction of landfill waste, as recycled paper does not end up in landfills.\n
+    \nProper disposal of paper waste is a simple and effective way to contribute to sustainable waste management. By properly separating and clearing paper, we can take an important step towards environmental protection and resource conservation.</string>
+    <string name="rest_text">\n Residual waste, also known as household waste or residual waste, includes all waste that does not fall into other waste categories such as paper, glass, plastic, or biowaste. It is a heterogeneous mixture of waste that is not recyclable or compostable. Proper disposal of residual waste is important to ensure safe and proper waste disposal.
+
+    \n
+    \n What to consider when disposing of residual waste?\n
+    \n 1. Separation from other types of waste:\n
+
+    Residual waste should be collected separately from other types of waste. In many regions, there are special residual waste bins or bags for this purpose.\n
+    \n
+    Removing packaging:\n
+    Packaging should be removed, where possible, as it can often be directed to other recycling or disposal processes.\n
+    \n
+    Non-recyclable materials:\n
+    This includes items such as hygiene products like diapers, plastics that are not recyclable, coated paper products, and more.\n
+    \n
+    Liquids and chemicals:\n
+    Liquids such as paints, cleaning agents, or other chemicals do not belong in residual waste. These should be disposed of at local collection points for hazardous waste.\n
+    \n
+    What can go in the residual waste?\n
+    \n- Diapers\n- Disposable tableware\n- Coated papers\n- Vacuum cleaner bags\n- Non-recyclable plastics\n
+    \n What should not go in the residual waste?\n
+    \n- Batteries\n- Electrical appliances\n- Chemicals\n- Liquids\n- Glass\n- Paper, cardboard, or paperboard
+    \n Advantages of proper residual waste disposal:\n
+    \n- Avoidance of odor and pest infestation\n- Ensuring proper waste disposal\n
+    \n Proper disposal of residual waste is an important step towards efficient waste management. By ensuring that only non-recyclable waste is thrown into residual waste and hazardous materials are disposed of correctly, we contribute to reducing environmental impact and maintaining a clean environment.</string>
+    <string name="recyclingcodes_text">
+    \n Recycling codes are standardized labels placed on packaging and products to inform about the material used and whether it is recyclable. For example, the code 02 PE-HD refers to High-Density Polyethylene (PE-HD), a widely used and recyclable plastic material. Polyethylene is known for its durability and versatile applications. PE-HD is often used for containers, bottles, bags, and other packaging.
+
+    \n Recycling codes are an important source of information for consumers to understand how to properly dispose of and recycle packaging and products. They also assist in the efficient sorting and processing of recyclable materials in recycling facilities. By understanding these codes, consumers can contribute to environmental protection by promoting recycling and reducing the use of raw materials.
+    </string>
+
+
+
+    <!-- Preference Titles -->
+    <string name="messages_header">Messages</string>
+    <string name="sync_header">Sync</string>
+
+    <!-- Messages Preferences -->
+    <string name="signature_title">Your signature</string>
+    <string name="reply_title">Default reply action</string>
+
+    <!-- Sync Preferences -->
+    <string name="sync_title">Sync email periodically</string>
+    <string name="attachment_title">Download incoming attachments</string>
+    <string name="attachment_summary_on">Automatically download attachments for incoming emails
+    </string>
+    <string name="attachment_summary_off">Only download attachments when manually requested</string>
+
+    <string name="nicht_gefunden">This product could not be found, sorry!</string>
+    <string name="produktname">Product Name: </string>
+    <string name="fehlerstring">Error </string>
+    <string name="fehlerstring2">has occurred.</string>
+    <string name="keineverpackung">Unfortunately, no information about the packaging was found.</string>
+    <string name="entsorgungsstring">\nDispose of the packaging here:\n</string>
+    <string name="verpackungsstring">\nThis is how the packaging is classified:\n</string>
+    <string name="clickstring">Click on the bins to learn more!</string>
+
+    <string name="recyclingcodes_text2">Here are some recycling codes and their meanings:</string>
+    <string name="code">Code</string>
+    <string name="meaning">Meaning</string>
+    <string name="bin">Bin</string>
+
+    <string name="code_01">01</string>
+    <string name="code_01_meaning">PET</string>
+    <string name="code_01_bin">Yellow bin or deposit</string>
+
+    <string name="code_02">02</string>
+    <string name="code_02_meaning">PE HD</string>
+    <string name="code_02_bin">Yellow bin or residual waste</string>
+
+    <string name="code_03">03</string>
+    <string name="code_03_meaning">PVC</string>
+    <string name="code_03_bin">Residual waste</string>
+
+    <string name="code_04">04</string>
+    <string name="code_04_meaning">PE LD</string>
+    <string name="code_04_bin">Yellow bin</string>
+
+    <string name="code_05">05</string>
+    <string name="code_05_meaning">PP</string>
+    <string name="code_05_bin">Yellow bin or residual waste</string>
+
+    <string name="code_06">06</string>
+    <string name="code_06_meaning">PS</string>
+    <string name="code_06_bin">Yellow bin</string>
+
+    <string name="code_07">07</string>
+    <string name="code_07_meaning">Other \nPlastics</string>
+    <string name="code_07_bin">Yellow bin or residual waste</string>
+
+    <string name="code_08_14">08-14</string>
+    <string name="code_08_14_meaning">Batteries</string>
+    <string name="code_08_14_bin">Battery collection</string>
+
+    <string name="code_20">20</string>
+    <string name="code_20_meaning">Corrugated cardboard</string>
+    <string name="code_20_bin">Paper bin</string>
+
+    <string name="code_21">21</string>
+    <string name="code_21_meaning">Cardboard</string>
+    <string name="code_21_bin">Paper bin</string>
+
+    <string name="code_22">22</string>
+    <string name="code_22_meaning">Paper</string>
+    <string name="code_22_bin">Paper bin</string>
+
+    <string name="code_40">40</string>
+    <string name="code_40_meaning">Steel</string>
+    <string name="code_40_bin">Yellow bag or bulky waste</string>
+
+    <string name="code_41">41</string>
+    <string name="code_41_meaning">Aluminum</string>
+    <string name="code_41_bin">Yellow bag or bulky waste</string>
+
+    <string name="code_50">50</string>
+    <string name="code_50_meaning">Wood</string>
+    <string name="code_50_bin">Organic waste bin</string>
+
+    <string name="code_51">51</string>
+    <string name="code_51_meaning">Cork</string>
+    <string name="code_51_bin">Organic waste bin</string>
+
+    <string name="code_60">60</string>
+    <string name="code_60_meaning">Cotton</string>
+    <string name="code_60_bin">Old clothes or residual waste</string>
+
+    <string name="code_61">61</string>
+    <string name="code_61_meaning">Jute</string>
+    <string name="code_61_bin">Old clothes or residual waste</string>
+
+    <string name="code_70">70</string>
+    <string name="code_70_meaning">Colorless glass</string>
+    <string name="code_70_bin">Clear glass container</string>
+
+    <string name="code_71">71</string>
+    <string name="code_71_meaning">Green glass</string>
+    <string name="code_71_bin">Green glass container</string>
+
+    <string name="code_72">72</string>
+    <string name="code_72_meaning">Brown glass</string>
+    <string name="code_72_bin">Brown glass container</string>
+
+    <string name="code_80_98">80-98</string>
+    <string name="code_80_98_meaning">Composite</string>
+    <string name="code_80_98_bin">Residual waste</string>
+
+    <string name="neuerscan">New Scan</string>
+    <string name="scanergebnis">Scan result</string>
+    <string name="plastik">Plastic</string>
+    <string name="verbundmaterial">Composite Material</string>
+    <string name="papier2">Paper</string>
+    <string name="glas2">Glass</string>
+    <string name="metall">Metal</string>
+    <string name="unverpackt">Unpackaged</string>
+    <string name="plastikfrei">Plastic-Free</string>
+    <string name="starkverpackt">Excessively Packaged</string>
+    <string name="angemessenverpackt">Appropriately Packaged</string>
+    <string name="mehrweg">Deposit/Reusable System</string>
+    <string name="mehrweg_text">Reusable or Mehrweg is a concept based on reusability and sustainability. Unlike single-use products that are discarded after one use, reusable products are designed to be used multiple times. This helps reduce waste and conserve resources. \n
+
+\nExamples of reusable products include refillable bottles for beverages, reusable shopping bags, lunch boxes, and coffee cups. These products are designed to be cleaned and used again after each use, rather than being disposed of. \n
+
+\nThe use of reusable products has many environmental benefits. It reduces the amount of single-use waste ending up in landfills or polluting the environment. Additionally, reusables decrease the need for new raw materials to produce disposable items. \n
+
+\nReusable systems can also have economic benefits by supporting local economies. For instance, regional deposit systems for bottles can create jobs and strengthen local supply chains. \n
+
+\nTo effectively utilize reusables, it is important to properly maintain and clean the products to ensure longevity. Consumers can also contribute to environmental protection by practicing conscious consumption and choosing reusable alternatives. By embracing reusables, we can collectively take a significant step towards a more sustainable future.
+</string>
+
+    <string name="hometext">In this app, you can learn about the waste disposal system in Germany. \n \n
+    Have packaging and not sure which bin it belongs in? \
+    Try out the scanner!</string>
+
+</resources>

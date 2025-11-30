@@ -1,0 +1,519 @@
+<resources>
+    <string name="app_name">MüllMeister</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">MüllMeister</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Sprache</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_tonnen">Mülltonnen</string>
+    <string name="menu_recycling">Recyclingcodes</string>
+    <string name="hello_blank_fragment">Willkommen zu MüllMeister!</string>
+    <string name="impressum">Impressum</string>
+
+    <string name="altkleider">Altkleider</string>
+    <string name="batterien">Batterien</string>
+    <string name="bio">Biomüll</string>
+    <string name="elektro">Elektro</string>
+    <string name="gelb">Gelbe(r) Tonne/Sack</string>
+    <string name="glas">Altglas</string>
+    <string name="papier">Papier</string>
+    <string name="rest">Restmüll</string>
+
+    <string name="select_language">Select Language:</string>
+    <string name="save">Save</string>
+    <!--string name="impressum_text">§</string-->
+    <string name="impressum_text">Jonas Fischer\n
+Josephstraße 38\n
+44791 Bochum\n
+\n
+Kontakt:\n
+E-Mail: joneli27 [at] aol.com\n
+\n
+Vertretungsberechtigte Person:\n
+Jonas Fischer\n
+\n
+Umsatzsteuer-Identifikationsnummer:\n
+USt-IdNr.: Nicht zutreffend\n
+\n
+Register:\n
+Registergericht: Nicht zutreffend\n
+Registernummer: Nicht zutreffend\n
+        Ich, Jonas Fischer, Betreiber der App Müllmeister, nehme den Schutz Ihrer Daten ernst. In dieser Datenschutzerklärung informiere ich Sie darüber, welche personenbezogenen Daten ich durch die Nutzung meiner App erhebe, zu welchem Zweck und wie ich sie verwende.\n
+\n
+### Erhobene Daten\n
+Meine App erhebt keine personenbezogenen Daten. Die einzigen lokal erfassten Daten sind die EAN-Nummern der gescannten Barcodes.\n
+\n
+### Zweck der Datenverwendung\n
+Die App verwendet keine personenbezogenen Daten. Ermittlung der Produkte und Verpackungen.\n
+\n
+### Weitergabe an Dritte\n
+Die App gibt den gescannten Barcode per API-Anfrage an https://opengtindb.org/ weiter, um eine Datenbankabfrage für das Produkt zu starten. Diese Weitergabe dient ausschließlich dem Zweck der Produktsuche.\n
+\n
+### Datensicherheit\n
+Die App verwendet HTTPS-Verschlüsselung, um die Sicherheit der übertragenen Daten zu gewährleisten.\n
+\n
+### Rechte der Nutzer\n
+Da ich keine personenbezogenen Daten erhebe, haben Sie keine spezifischen Rechte bezüglich dieser Daten. Sollten Sie Fragen zur Verwendung der App oder zur Datenschutzerklärung haben, können Sie mich jederzeit per E-Mail unter joneli27 [at] aol.com kontaktieren.\n
+\n
+Diese Datenschutzerklärung gilt nur für die Nutzung der App Müllmeister und nicht für die Verwendung von Websites oder Diensten, auf die über Links innerhalb der App zugegriffen werden kann.\n
+\n
+Letzte Aktualisierung: 01.04.2024\n
+
+       </string>
+
+    <string name="altkleider_text">Bevor man Altkleider entsorgt, gibt es einige wichtige Punkte zu beachten, um sicherzustellen, dass die Kleidung richtig recycelt oder wiederverwendet wird. Hier sind einige Richtlinien und Tipps für die Entsorgung von Altkleidern:
+\n
+\n 1. Zustand der Kleidung:
+\n   - Kleidung sollte sauber und trocken sein, bevor sie in Altkleidercontainer geworfen wird. Vermeide verschmutzte oder nasse Kleidung, da dies die Wiederverwendung oder das Recycling erschweren kann.
+\n
+\n 2. Trennung von anderen Materialien:
+\n   - Stelle sicher, dass die Altkleidung nicht mit anderen Abfallmaterialien wie Plastik oder Papier vermischt ist. Halte die Altkleidung separat, um eine effiziente Verarbeitung zu ermöglichen.
+\n
+\n 3. Verpackung:
+        \n - Es ist in der Regel nicht erforderlich, Altkleidung in Plastiktüten zu verpacken, bevor sie in den Altkleidercontainer geworfen wird. Lose Kleidung ist ausreichend.
+\n
+\n 4. Erlaubte Kleidungsstücke:
+\n   - In Altkleidercontainer dürfen gut erhaltene Kleidungsstücke aller Art geworfen werden, einschließlich Hosen, Hemden, Pullover, Schuhe, Jacken, Mäntel, Unterwäsche, usw.
+\n   - Auch Accessoires wie Gürtel, Taschen, Schals und Handschuhe sind in der Regel erlaubt.
+\n   - Bettwäsche und Handtücher können ebenfalls in Altkleidercontainer entsorgt werden.
+\n
+\n 5. Nicht erlaubte Gegenstände:
+\n   - Matratzen, Teppiche und andere sperrige Gegenstände gehören nicht in Altkleidercontainer.
+\n   - Verschmutzte oder beschädigte Kleidung, die nicht mehr tragbar ist, sollte nicht in Altkleidercontainer geworfen werden.
+\n   - Elektronik, Glas, Metalle oder andere Abfallarten gehören ebenfalls nicht in Altkleidercontainer.
+\n
+\n 6. Auswahl von Altkleidercontainern:
+\n   - Achte darauf, die richtigen Altkleidercontainer zu wählen. Diese sind oft in der Nähe von Recyclinghöfen, Supermärkten oder anderen öffentlichen Einrichtungen zu finden.
+\n
+\n 7. Lokale Regeln und Vorschriften:
+\n   - Es ist wichtig, die lokalen Regeln und Vorschriften für die Entsorgung von Altkleidern zu beachten. Manche Gemeinden haben spezifische Anforderungen oder Sammeltage für Altkleidersammlungen.
+\n
+\n Durch die Einhaltung dieser Richtlinien kann man sicherstellen, dass die Altkleidung effizient und umweltfreundlich entsorgt wird. Dies unterstützt die Wiederverwendung von Kleidung und hilft, Ressourcen zu sparen.</string>
+
+    <string name="batterien_text">Batterien spielen eine wesentliche Rolle in unserem täglichen Leben, ob in unseren Fernbedienungen, Uhren oder elektronischen Geräten. Wenn es jedoch um ihre Entsorgung geht, ist es wichtig, dies auf umweltfreundliche und sichere Weise zu tun. Batterien enthalten schädliche Chemikalien wie Quecksilber, Blei und Cadmium, die eine ernsthafte Umweltverschmutzung verursachen können, wenn sie nicht ordnungsgemäß entsorgt werden.
+\n
+\n Was ist bei der Entsorgung von Batterien zu beachten?
+\n
+\n 1. Separieren von anderen Abfällen:
+\n   - Batterien sollten immer separat von anderen Abfällen gesammelt werden, um Kontamination zu vermeiden und eine effiziente Recycling- oder Entsorgungsprozesse zu ermöglichen.
+\n
+\n 2. Sammelstellen für Batterien:
+\n   - Viele Geschäfte und Recyclinghöfe bieten spezielle Behälter oder Sammelstellen für gebrauchte Batterien an. Diese sollten genutzt werden, um eine ordnungsgemäße Entsorgung zu gewährleisten.
+\n
+\n 3. Batterietypen:
+\n   - Es gibt verschiedene Arten von Batterien wie Alkali-, Lithium-Ionen-, Blei- und NiMH-Batterien. Es ist wichtig, den Batterietyp zu kennen, da einige eine spezielle Behandlung erfordern.
+\n
+\n 4. Kennzeichnung von Batterien:
+\n   - Batterien sollten immer mit dem Recycling-Symbol gekennzeichnet sein. Dies zeigt an, dass sie für Recyclingzwecke vorgesehen sind und nicht im normalen Abfall landen sollten.
+\n
+\n 5. Vollständig entladen:
+\n   - Bevor Batterien entsorgt werden, sollten sie vollständig entladen sein. Dies minimiert das Risiko von Bränden oder anderen Problemen während des Transports und der Lagerung.
+\n
+\n 6. Nicht ins Feuer werfen:
+\n   - Batterien sollten niemals ins Feuer geworfen werden, da dies gefährliche Chemikalien freisetzen kann.
+\n
+\n Was darf in die Batterien-Sammelbehälter?
+\n
+\n- AA, AAA, C, D und 9-Volt-Batterien
+\n- Lithium-Ionen-Batterien (wie die in Smartphones und Laptops)
+\n- Knopfzellenbatterien (wie die in Uhren)
+\n- Blei-Säure-Batterien (wie Autobatterien)
+\n
+\nWas sollte nicht in die Batterien-Sammelbehälter?
+
+\n- Beschädigte oder ausgelaufene Batterien
+\n- Nicht-Batterien-Gegenstände (wie Stifte oder Münzen)
+\n- Wiederaufladbare Batterien, es sei denn, die Sammelstelle akzeptiert sie ausdrücklich
+\n
+\nDurch die korrekte Entsorgung von Batterien können wir sicherstellen, dass schädliche Chemikalien nicht in die Umwelt gelangen und dass die wertvollen Materialien in den Batterien wiederverwendet werden können. Dies ist ein wichtiger Schritt für eine nachhaltigere Zukunft und den Schutz unserer Umwelt.</string>
+    <string name="bio_text">
+Biomüll, auch bekannt als organische Abfälle, besteht hauptsächlich aus pflanzlichen und tierischen Abfällen. Dazu gehören Küchenabfälle wie Obst- und Gemüsereste, Kaffeefilter, Eierschalen, aber auch Gartenabfälle wie Rasenschnitt, Laub und Zweige. Die richtige Entsorgung von Biomüll ist wichtig, da er in speziellen Anlagen kompostiert werden kann, um nährstoffreiche Erde herzustellen.
+\n
+\n Was ist bei der Entsorgung von Biomüll zu beachten?
+\n
+\n 1. Trennung von anderen Abfällen:
+ \n  - Biomüll sollte getrennt von Restmüll und anderen Abfallarten gesammelt werden. Viele Gemeinden bieten separate Behälter oder Kompostierungsbeutel für Biomüll an.
+\n
+\n 2. Kompostierbare Beutel
+        \n - Für die Sammlung von Biomüll können kompostierbare Beutel verwendet werden. Diese Beutel zersetzen sich zusammen mit dem Biomüll und können in den Kompostierungsanlagen verarbeitet werden.
+\n
+\n 3. Was darf in den Biomüllbehälter?
+\n
+\n- Obst- und Gemüsereste
+\n- Kaffeefilter und Teebeutel
+\n- Eierschalen
+\n- Verwelkte Blumen
+\n- Rasenschnitt und Laub
+\n- Kleine Mengen an unbehandeltem Holz
+\n- Haustierkot (nur wenn die Sammelstelle dies erlaubt)
+
+\n 4. Was sollte nicht in den Biomüllbehälter?
+\n
+\n- Plastik oder Metall
+\n- Glas
+\n- Behandeltes Holz (wie lackierte oder beschichtete Möbel)
+\n- Tierkadaver (diese gehören in spezielle Tierkörperentsorgungsanlagen)
+\n
+\n 5. Geruchskontrolle:
+\n   - Um unangenehme Gerüche zu vermeiden, ist es ratsam, den Biomüll regelmäßig zu entleeren und den Behälter sauber zu halten. Einige Gemeinden bieten auch spezielle Biomüllbeutel mit Geruchskontrolle an.
+\n
+\n 6. Behälter für Biomüll:
+\n   - Es gibt verschiedene Arten von Behältern für Biomüll, von kleinen Eimern für die Küche bis zu größeren Tonnen für den Garten. Wähle den Behälter, der am besten zu deinen Bedürfnissen passt.
+\n
+\n Vorteile der richtigen Entsorgung von Biomüll:
+\n
+\n- Reduzierung des Gesamtmüllaufkommens
+\n- Produktion von nährstoffreicher Erde durch Kompostierung
+\n- Entlastung von Deponien und Müllverbrennungsanlagen
+\n- Beitrag zum Umweltschutz und zur nachhaltigen Abfallwirtschaft
+\n
+\nDurch die richtige Entsorgung von Biomüll können wir nicht nur wertvolle Ressourcen recyceln, sondern auch einen positiven Beitrag zur Umwelt leisten und unsere Gärten mit natürlicher, gesunder Erde versorgen.</string>
+    <string name="elektro_text">Elektroschrott, auch als E-Schrott oder Elektronikschrott bekannt, umfasst alle nicht mehr funktionsfähigen oder veralteten elektronischen Geräte. Dazu gehören Computer, Handys, Fernseher, Haushaltsgeräte, Batterien und vieles mehr. Die richtige Entsorgung von Elektroschrott ist entscheidend, da diese Geräte oft gefährliche Substanzen enthalten können und Recycling eine umweltfreundliche Möglichkeit ist, wertvolle Ressourcen zurückzugewinnen.
+\n
+\n Was ist bei der Entsorgung von Elektroschrott zu beachten?
+\n
+\n 1. Trennung von anderen Abfällen:
+   \n- Elektroschrott sollte immer separat von anderen Abfällen gesammelt werden. Viele Recyclinghöfe oder Sammelstellen bieten spezielle Container oder Abgabemöglichkeiten für Elektroschrott an.
+
+\n
+\n 2. Art der Elektrogeräte:
+   \n- Es gibt verschiedene Arten von Elektrogeräten, die unterschiedlich entsorgt werden müssen. Große Geräte wie Kühlschränke und Waschmaschinen erfordern oft eine spezielle Abholung oder Abgabe, während kleinere Geräte wie Handys und Computer oft direkt abgegeben werden können.
+\n
+\n 3. Batterien und Akkus:
+   \n- Stelle sicher, dass Batterien und Akkus aus Elektrogeräten vor der Entsorgung entfernt werden. Diese sollten separat entsorgt werden, da sie gefährliche Chemikalien enthalten können.
+
+\n
+\n 4. Recyclingmöglichkeiten:
+   \n- Viele Elektrogeräte können recycelt werden, um wertvolle Metalle wie Gold, Silber und Kupfer zurückzugewinnen. Dies trägt zur Schonung natürlicher Ressourcen bei und reduziert den Bedarf an neuen Materialien.
+
+\n
+\n 5. Wiederverwendung:
+   \n- Funktionierende Elektrogeräte können oft wiederverwendet oder repariert werden. Spenden oder Verkaufen an Second-Hand-Läden oder Online-Plattformen ist eine gute Möglichkeit, Elektrogeräte einem neuen Leben zuzuführen.
+
+\n
+\n Was darf in den Elektroschrott-Container?
+
+\n
+\n- Computer und Laptops
+\n- Handys und Tablets
+\n- Fernseher und Monitore
+\n- Haushaltsgeräte wie Mikrowellen, Staubsauger, Mixer
+\n- Batterien und Akkus
+\n- Kabel und Ladegeräte
+\n- Elektronikspielzeug
+
+\n
+\n Was sollte nicht in den Elektroschrott-Container?
+
+\n
+\n- Leuchtstofflampen und Energiesparlampen (diese sollten korrekt als Sondermüll entsorgt werden)
+\n- Große Haushaltsgeräte wie Kühlschränke und Waschmaschinen (häufige Abholung oder spezielle Entsorgung erforderlich)
+\n- Flachbildschirme und CRT-Monitore (kann Quecksilber enthalten und sollte entsprechend entsorgt werden)
+
+\n
+\nDurch die richtige Entsorgung von Elektroschrott können wir wertvolle Ressourcen recyceln und schädliche Stoffe aus der Umwelt fernhalten. Es ist wichtig, sich bewusst zu sein, wie Elektroschrott entsorgt werden sollte, um die Umwelt zu schützen und nachhaltige Praktiken zu fördern.</string>
+    <string name="gelb_text">Die gelbe Tonne oder der gelbe Sack ist eine spezielle Sammelstelle für Verpackungsmaterialien aus Kunststoff, Metall und Verbundstoffen. Diese Materialien werden recycelt, um neue Produkte herzustellen und Ressourcen zu schonen. Die richtige Entsorgung von Verpackungsmaterialien in der gelben Tonne ist wichtig, um Recycling zu fördern und die Umweltbelastung zu reduzieren.
+
+\n
+\n Was gehört in die gelbe Tonne bzw. den gelben Sack?
+
+\n
+\n- Plastikverpackungen wie Folien, Beutel, Joghurtbecher, Plastikflaschen
+\n- Metallverpackungen wie Konservendosen, Getränkedosen, Alufolien
+\n- Verbundstoffverpackungen wie Tetra Paks für Milch und Saft
+
+\n
+\n Was sollte nicht in die gelbe Tonne bzw. den gelben Sack?
+
+\n
+\n- Glasverpackungen (gehören in den Altglascontainer)
+\n- Papierverpackungen (kommen in die blaue Tonne oder den Papiercontainer)
+\n- Bioabfälle (für die Biotonne)
+\n- Elektrogeräte oder Elektroschrott (richtige Entsorgung in Recyclinghöfen)
+
+\n
+\n Was ist bei der Entsorgung in der gelben Tonne zu beachten?
+
+\n
+\n- Verpackungsmaterialien sollten entleert und sauber sein, bevor sie in die gelbe Tonne oder den gelben Sack kommen.
+\n- Flaschen sollten z.B. ausgespült und Verpackungen von Lebensmittelresten befreit werden.
+\n- Spülen Sie leere Konservendosen aus, um Geruch und Ungezieferbefall zu vermeiden.
+\n- Drücken Sie Luft aus Plastikverpackungen, um Platz zu sparen.
+
+\n
+\n Vorteile der gelben Tonne/gelben Sack:
+
+\n
+\n- Recycling und Wiederverwertung von Verpackungsmaterialien
+\n- Schonung natürlicher Ressourcen durch die Verwendung von recycelten Materialien für neue Produkte
+\n- Reduzierung der Umweltbelastung und Mülldeponien
+
+\n
+Die gelbe Tonne oder der gelbe Sack ist ein wichtiger Teil des Recyclingprozesses für Verpackungsmaterialien. Durch die richtige Entsorgung helfen wir, wertvolle Ressourcen zu erhalten und die Umweltbelastung zu minimieren. Es ist wichtig, Verpackungsmaterialien korrekt in die gelbe Tonne zu werfen, um sicherzustellen, dass sie recycelt werden können und nicht in der falschen Tonne landen.</string>
+    <string name="glas_text">Altglas ist eine der am häufigsten recycelten Materialien und spielt eine wichtige Rolle im Umweltschutz. Es umfasst Glasverpackungen wie Flaschen und Gläser, die nach Gebrauch gesammelt und wiederverwertet werden können. Die richtige Entsorgung von Altglas ist wichtig, da es zu einer nachhaltigen Ressourcennutzung beiträgt und die Umweltbelastung reduziert.\n
+\n
+ Was ist bei der Entsorgung von Altglas zu beachten?\n
+ 1. Trennung nach Farben:\n
+   - Altglas wird oft nach Farben getrennt gesammelt, da unterschiedliche Farben unterschiedliche Recyclingprozesse erfordern. Grünes, braunes und weißes Glas sollten separat gesammelt werden.\n
+\n
+ 2. Entfernen von Verschlüssen und Etiketten:\n
+   - Vor dem Entsorgen von Altglas sollten Verschlüsse und Etiketten entfernt werden. Verschlüsse können aus Metall oder Kunststoff bestehen und sollten getrennt entsorgt werden.\n
+\n
+ 3. Spülen von Glasbehältern:\n
+   - Glasbehälter sollten ausgespült werden, um Rückstände von Lebensmitteln zu entfernen und unangenehme Gerüche zu vermeiden.\n
+\n
+ 4. Scherben oder Bruchglas:\n
+   - Glasscherben oder Bruchglas sollten nicht in den Altglascontainer geworfen werden. Sie können andere Glasbehälter beschädigen und die Sicherheit der Sammler gefährden. Stattdessen sollten sie sicher verpackt und als Restmüll entsorgt werden.\n
+\n
+ 5. Altglascontainer nutzen:\n
+   - Viele Städte und Gemeinden bieten spezielle Altglascontainer an, in denen Altglas gesammelt wird. Diese Container sind oft farblich nach Glasart getrennt.\n
+\n
+ Was darf in den Altglascontainer?\n
+- Weinflaschen\n
+- Bierflaschen\n
+- Saftflaschen\n
+- Konservengläser\n
+- Glasbehälter für Lebensmittel wie Marmeladen- und Gurkengläser\n
+\n
+### Was sollte nicht in den Altglascontainer?\n
+- Fensterglas oder Spiegel (diese haben eine andere Zusammensetzung und sollten nicht mit Altglas gemischt werden)\n
+- Porzellan oder Keramik (diese gehören nicht in den Altglascontainer)\n
+\n
+Vorteile der richtigen Altglasentsorgung:\n
+- Schonung natürlicher Ressourcen durch Recycling\n
+- Reduzierung der Umweltbelastung durch weniger Neuproduktion von Glas\n
+- Einsparung von Energie, da recyceltes Glas weniger Energie benötigt als die Herstellung von neuem Glas\n
+\n
+Die richtige Entsorgung von Altglas ist ein einfacher, aber effektiver Weg, um zur Nachhaltigkeit und Umweltschutz beizutragen. Indem wir Altglas in die richtigen Container werfen und auf die Trennung nach Farben achten, können wir einen positiven Beitrag zur Kreislaufwirtschaft leisten und die natürlichen Ressourcen schonen.</string>
+    <string name="papier_text">Papiermüll ist eine der häufigsten Abfallarten in unseren Haushalten und Büros. Es umfasst Zeitungen, Zeitschriften, Kartons, Verpackungen, Büropapier und vieles mehr. Die richtige Entsorgung von Papiermüll ist wichtig, um Ressourcen zu schonen, die Umwelt zu schützen und die Papierproduktion zu reduzieren.
+
+\n
+Was ist bei der Entsorgung von Papiermüll zu beachten?
+\n
+\n1. Trennung nach Sorten:
+\n   - Papiermüll sollte nach verschiedenen Sorten getrennt werden, um die Recyclingfähigkeit zu verbessern. Zeitungen und Zeitschriften sollten getrennt von Kartons und Büropapier gesammelt werden.
+\n
+\n2. Entfernen von Verschmutzungen:
+\n   - Bevor Papiermüll entsorgt wird, sollte er von jeglichen Verschmutzungen befreit werden. Dies bedeutet das Entfernen von Plastikteilen, Metallklammern oder anderen nicht-papierlichen Materialien.
+\n
+\n3. Zusammenpressen oder Zerkleinern:
+\n   - Um den Platz zu optimieren und den Transport zu erleichtern, kann Papiermüll zusammengepresst oder zerkleinert werden. Dies erleichtert auch den Recyclingprozess.
+
+\n4. Verpackungsmaterialien entfernen:
+\n   - Verpackungsmaterialien wie Plastik- oder Styroporverpackungen sollten vom Papiermüll entfernt und separat entsorgt werden.
+\n
+\n Was darf in den Papiermüll?
+\n
+\n- Zeitungen und Zeitschriften
+\n- Kartons (zerlegt)
+\n- Büropapier (ohne Folienbeschichtung)
+\n- Verpackungspapier (ohne Verschmutzungen)
+\n- Schreibpapier
+\n
+\nWas sollte nicht in den Papiermüll?
+\n
+\n- Plastik oder Kunststoffe
+\n- Metallteile (wie Büroklammern oder Heftzwecken)
+\n- Lebensmittelverpackungen (mit Folienbeschichtung)
+\n- Wachspapier oder beschichtetes Papier
+\n
+\n Vorteile der richtigen Papiermüllentsorgung:
+\n
+\n- Recycling von Papier spart Energie und reduziert den Bedarf an neuem Zellstoff.
+\n- Schutz von Wäldern, da weniger Bäume für die Papierproduktion gefällt werden müssen.
+\n- Reduzierung von Deponiemüll, da recyceltes Papier nicht auf Mülldeponien landet.
+\n
+Die richtige Entsorgung von Papiermüll ist ein einfacher und effektiver Weg, um zur nachhaltigen Abfallwirtschaft beizutragen. Indem wir Papier ordnungsgemäß trennen und von Verschmutzungen befreien, können wir einen wichtigen Schritt in Richtung Umweltschutz und Ressourcenschonung machen.</string>
+    <string name="rest_text">Restmüll, auch als Hausmüll oder Restabfall bekannt, umfasst alle Abfälle, die nicht in die anderen Abfallkategorien wie Papier, Glas, Kunststoff oder Biomüll fallen. Es handelt sich um eine heterogene Mischung von Abfällen, die nicht wiederverwertbar oder kompostierbar sind. Die richtige Entsorgung von Restmüll ist wichtig, um eine sichere und ordnungsgemäße Müllentsorgung zu gewährleisten.
+\n
+\n Was ist bei der Entsorgung von Restmüll zu beachten?
+\n
+\n 1. Trennung von anderen Abfallarten:
+\n   - Restmüll sollte von anderen Abfallarten getrennt gesammelt werden. In vielen Regionen gibt es dafür spezielle Restmülltonnen oder Säcke.
+\n
+\n 2. Verpackungen entfernen:
+\n   - Verpackungen sollten, soweit möglich, entfernt werden, da sie oft anderen Recycling- oder Entsorgungsprozessen zugeführt werden können.
+\n
+\n3. Nicht wiederverwertbare Materialien:
+\n   - Dazu gehören beispielsweise Hygieneartikel wie Windeln, Kunststoffe, die nicht recycelbar sind, beschichtete Papierprodukte und vieles mehr.
+\n
+\n 4. Flüssigkeiten und Chemikalien:
+\n   - Flüssigkeiten wie Farben, Reinigungsmittel oder andere Chemikalien gehören nicht in den Restmüll. Diese sollten bei lokalen Sammelstellen für Sonderabfälle abgegeben werden.
+\n
+\n Was darf in den Restmüll?
+\n
+\n- Windeln
+\n- Einweggeschirr
+\n- beschichtete Papiere
+\n- Staubsaugerbeutel
+\n- nicht recycelbare Kunststoffe
+\n
+\n Was sollte nicht in den Restmüll?
+\n
+\n- Batterien
+\n- Elektrogeräte
+\n- Chemikalien
+\n- Flüssigkeiten
+\n- Altglas
+\n- Papier, Karton oder Pappe
+
+\n Vorteile der richtigen Restmüllentsorgung:
+\n
+\n- Vermeidung von Geruchsbelästigung und Ungezieferbefall
+\n- Sicherstellung einer ordnungsgemäßen Müllentsorgung
+\n
+Die richtige Entsorgung von Restmüll ist ein wichtiger Schritt für eine effiziente Abfallwirtschaft. Indem wir darauf achten, nur nicht wiederverwertbare Abfälle in den Restmüll zu werfen und gefährliche Materialien korrekt zu entsorgen, tragen wir dazu bei, die Umweltbelastung zu reduzieren und eine saubere Umgebung zu erhalten.</string>
+    <string name="recyclingcodes_text">\nRecyclingcodes sind standardisierte Kennzeichnungen, die auf Verpackungen und Produkten angebracht sind, um zu informieren, welches Material verwendet wurde und ob es recycelbar ist. Der Code 02 PE-HD bezieht sich dabei zum Beispiel auf Polyethylen hoher Dichte (PE-HD), ein weit verbreitetes und recycelbares Kunststoffmaterial. Polyethylen ist für seine Haltbarkeit und vielseitigen Anwendungen bekannt. PE-HD wird häufig für Behälter, Flaschen, Beutel und andere Verpackungen verwendet.
+
+
+\nRecyclingcodes sind eine wichtige Informationsquelle für Verbraucher, um zu verstehen, wie sie Verpackungen und Produkte richtig entsorgen und recyceln können. Sie helfen auch bei der effizienten Sortierung und Verarbeitung von recycelbaren Materialien in Recyclinganlagen. Durch das Verständnis dieser Codes können Verbraucher einen Beitrag zum Umweltschutz leisten, indem sie Recycling fördern und die Nutzung von Rohstoffen reduzieren.</string>
+
+
+
+
+    <!-- Preference Titles -->
+    <string name="messages_header">Messages</string>
+    <string name="sync_header">Sync</string>
+
+    <!-- Messages Preferences -->
+    <string name="signature_title">Your signature</string>
+    <string name="reply_title">Default reply action</string>
+
+    <!-- Sync Preferences -->
+    <string name="sync_title">Sync email periodically</string>
+    <string name="attachment_title">Download incoming attachments</string>
+    <string name="attachment_summary_on">Automatically download attachments for incoming emails
+    </string>
+    <string name="attachment_summary_off">Only download attachments when manually requested</string>
+
+    <string name="nicht_gefunden">Das ist Produkt konnte leider nicht gefunden werden, sorry!</string>
+    <string name="produktname">Produktname: </string>
+    <string name="fehlerstring">Fehler </string>
+    <string name="fehlerstring2">ist aufgetreten.</string>
+    <string name="keineverpackung">Leider wurde keine Information über die Verpackung gefunden.</string>
+    <string name="entsorgungsstring">\nEntsorge die Verpackung hier:\n</string>
+    <string name="verpackungsstring">\nSo wird die Verpackung eingestuft:\n</string>
+    <string name="clickstring">Klicke auf die Tonnen um mehr zu erfahren!</string>
+
+    <string name="recyclingcodes_text2">Hier sind einige Recyclingcodes und ihre Bedeutungen:</string>
+    <string name="code">Code</string>
+    <string name="meaning">Bedeutung</string>
+    <string name="bin">Tonne</string>
+
+    <string name="code_01">01</string>
+    <string name="code_01_meaning">PET</string>
+    <string name="code_01_bin">Gelbe Tonne oder Pfand</string>
+
+    <string name="code_02">02</string>
+    <string name="code_02_meaning">PE HD</string>
+    <string name="code_02_bin">Gelbe Tonne oder Restmüll</string>
+
+    <string name="code_03">03</string>
+    <string name="code_03_meaning">PVC</string>
+    <string name="code_03_bin">Restmüll</string>
+
+    <string name="code_04">04</string>
+    <string name="code_04_meaning">PE LD</string>
+    <string name="code_04_bin">Gelbe Tonne</string>
+
+    <string name="code_05">05</string>
+    <string name="code_05_meaning">PP</string>
+    <string name="code_05_bin">Gelbe Tonne oder Restmüll</string>
+
+    <string name="code_06">06</string>
+    <string name="code_06_meaning">PS</string>
+    <string name="code_06_bin">Gelbe Tonne</string>
+
+    <string name="code_07">07</string>
+    <string name="code_07_meaning">Andere \nKunststoffe</string>
+    <string name="code_07_bin">Gelbe Tonne oder Restmüll</string>
+
+    <string name="code_08_14">08-14</string>
+    <string name="code_08_14_meaning">Batterien</string>
+    <string name="code_08_14_bin">Batteriensammlung</string>
+
+    <string name="code_20">20</string>
+    <string name="code_20_meaning">Wellpappe</string>
+    <string name="code_20_bin">Papiertonne</string>
+
+    <string name="code_21">21</string>
+    <string name="code_21_meaning">Pappe</string>
+    <string name="code_21_bin">Papiertonne</string>
+
+    <string name="code_22">22</string>
+    <string name="code_22_meaning">Papier</string>
+    <string name="code_22_bin">Papiertonne</string>
+
+    <string name="code_40">40</string>
+    <string name="code_40_meaning">Stahl</string>
+    <string name="code_40_bin">Gelber Sack oder Sperrmüll</string>
+
+    <string name="code_41">41</string>
+    <string name="code_41_meaning">Aluminium</string>
+    <string name="code_41_bin">Gelber Sack oder Sperrmüll</string>
+
+    <string name="code_50">50</string>
+    <string name="code_50_meaning">Holz</string>
+    <string name="code_50_bin">Biotonne</string>
+
+    <string name="code_51">51</string>
+    <string name="code_51_meaning">Kork</string>
+    <string name="code_51_bin">Biotonne</string>
+
+    <string name="code_60">60</string>
+    <string name="code_60_meaning">Baumwolle</string>
+    <string name="code_60_bin">Altkleider oder Restmüll</string>
+
+    <string name="code_61">61</string>
+    <string name="code_61_meaning">Jute</string>
+    <string name="code_61_bin">Altkleider oder Restmüll</string>
+
+    <string name="code_70">70</string>
+    <string name="code_70_meaning">Farbloses Glas</string>
+    <string name="code_70_bin">Altglas weiß</string>
+
+    <string name="code_71">71</string>
+    <string name="code_71_meaning">Grünes Glas</string>
+    <string name="code_71_bin">Altglas grün</string>
+
+    <string name="code_72">72</string>
+    <string name="code_72_meaning">Braunes Glas</string>
+    <string name="code_72_bin">Altglas braun</string>
+
+    <string name="code_80_98">80-98</string>
+    <string name="code_80_98_meaning">Verbund</string>
+    <string name="code_80_98_bin">Restmüll</string>
+
+    <string name="neuerscan">Neuer Scan</string>
+    <string name="scanergebnis">Scan Ergebnis</string>
+
+    <string name="plastik">Kunststoff</string>
+    <string name="verbundmaterial">Verbundmaterial</string>
+    <string name="papier2">Papier</string>
+    <string name="glas2">Glas</string>
+    <string name="metall">Metall</string>
+    <string name="unverpackt">Unverpackt</string>
+    <string name="plastikfrei">Plastikfrei</string>
+    <string name="starkverpackt">übertrieben stark verpackt</string>
+    <string name="angemessenverpackt">Angemessen verpackt</string>
+    <string name="mehrweg">Pfandsystem/Mehrwegsystem</string>
+    <string name="mehrweg_text">Mehrweg ist ein Konzept, das auf Wiederverwendung und Nachhaltigkeit basiert. Im Gegensatz zu Einwegprodukten, die nach einmaliger Verwendung weggeworfen werden, sind Mehrwegprodukte darauf ausgelegt, mehrfach verwendet zu werden. Dies trägt dazu bei, Abfall zu reduzieren und Ressourcen zu schonen. \n
+
+\nBeispiele für Mehrwegprodukte sind Mehrwegflaschen für Getränke, wiederverwendbare Einkaufstaschen, Brotdosen und Kaffeebecher. Diese Produkte sind so konzipiert, dass sie nach Gebrauch gereinigt und erneut verwendet werden können, anstatt entsorgt zu werden. \n
+
+\nDer Einsatz von Mehrwegprodukten hat viele Vorteile für die Umwelt. Er reduziert die Menge an Einwegabfällen, die in Deponien landen oder die Umwelt verschmutzen. Darüber hinaus verringert Mehrweg die Notwendigkeit neuer Rohstoffe für die Herstellung von Einwegartikeln. \n
+
+\nMehrwegsysteme können auch ökonomische Vorteile haben, indem sie lokale Wirtschaften unterstützen. Zum Beispiel können regionale Mehrwegsysteme zur Rücknahme von Flaschen dazu beitragen, Arbeitsplätze zu schaffen und lokale Lieferketten zu stärken. \n
+
+\nUm Mehrweg effektiv zu nutzen, ist es wichtig, die Produkte richtig zu pflegen und zu reinigen, damit sie lange halten. Verbraucher können auch durch bewussten Konsum und die Wahl von Mehrwegalternativen einen Beitrag zum Umweltschutz leisten. Indem wir auf Mehrweg setzen, können wir gemeinsam einen wichtigen Schritt in Richtung einer nachhaltigeren Zukunft gehen.
+    </string>
+
+    <string name="hometext">In dieser App kannst du dich über das Müllsystem in Deutschland informieren. \n \n
+    Du hast eine Verpackung und weißt nicht, in welchen Müll damit? \
+    Probiere den Scanner aus!</string>
+
+
+</resources>

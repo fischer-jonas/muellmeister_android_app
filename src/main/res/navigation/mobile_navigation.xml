@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    android:label="Scan Ergebnisse"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/restFragment"
+        android:name="com.muellmeister.muellmeister.RestFragment"
+        android:label="@string/rest"
+        tools:layout="@layout/fragment_rest" />
+    <fragment
+        android:id="@+id/papierFragment"
+        android:name="com.muellmeister.muellmeister.PapierFragment"
+        android:label="@string/papier"
+        tools:layout="@layout/fragment_papier" />
+    <fragment
+        android:id="@+id/glasFragment"
+        android:name="com.muellmeister.muellmeister.GlasFragment"
+        android:label="@string/glas"
+        tools:layout="@layout/fragment_glas" />
+    <fragment
+        android:id="@+id/gelbFragment"
+        android:name="com.muellmeister.muellmeister.GelbFragment"
+        android:label="@string/gelb"
+        tools:layout="@layout/fragment_gelb" />
+    <fragment
+        android:id="@+id/elektroFragment"
+        android:name="com.muellmeister.muellmeister.ElektroFragment"
+        android:label="@string/elektro"
+        tools:layout="@layout/fragment_elektro" />
+    <fragment
+        android:id="@+id/bioFragment"
+        android:name="com.muellmeister.muellmeister.BioFragment"
+        android:label="@string/bio"
+        tools:layout="@layout/fragment_bio" />
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.muellmeister.muellmeister.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_nav_home_to_nav_tonnen"
+            app:destination="@id/nav_tonnen" />
+        <action
+            android:id="@+id/action_nav_home_to_nav_impressum"
+            app:destination="@id/nav_impressum" />
+        <action
+            android:id="@+id/action_nav_home_to_nav_recycling"
+            app:destination="@id/nav_recycling" />
+        <action
+            android:id="@+id/action_nav_home_to_nav_scanner"
+            app:destination="@id/nav_scanner" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_tonnen"
+        android:name="com.muellmeister.muellmeister.ui.tonnen.TonnenFragment"
+        android:label="@string/menu_tonnen"
+        tools:layout="@layout/fragment_tonnen">
+        <action
+            android:id="@+id/action_nav_tonnen_to_fragment_altkleider"
+            app:destination="@id/fragment_altkleider" />
+        <action
+            android:id="@+id/action_nav_tonnen_to_batterienFragment"
+            app:destination="@id/batterienFragment" />
+        <action
+            android:id="@+id/action_nav_tonnen_to_bioFragment"
+            app:destination="@id/bioFragment" />
+        <action
+            android:id="@+id/action_nav_tonnen_to_elektroFragment"
+            app:destination="@id/elektroFragment" />
+        <action
+            android:id="@+id/action_nav_tonnen_to_gelbFragment"
+            app:destination="@id/gelbFragment" />
+        <action
+            android:id="@+id/action_nav_tonnen_to_glasFragment"
+            app:destination="@id/glasFragment" />
+        <action
+            android:id="@+id/action_nav_tonnen_to_papierFragment"
+            app:destination="@id/papierFragment" />
+        <action
+            android:id="@+id/action_nav_tonnen_to_mehrwegFragment"
+            app:destination="@id/fragment_mehrweg" />
+        <action
+            android:id="@+id/action_nav_tonnen_to_restFragment"
+            app:destination="@id/restFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_recycling"
+        android:name="com.muellmeister.muellmeister.ui.slideshow.SlideshowFragment"
+        android:label="@string/menu_recycling"
+        tools:layout="@layout/fragment_recycling" />
+    <fragment
+        android:id="@+id/nav_impressum"
+        android:name="com.muellmeister.muellmeister.Impressum"
+        android:label="@string/impressum"
+        tools:layout="@layout/fragment_impressum" />
+    <fragment
+        android:id="@+id/fragment_altkleider"
+        android:name="com.muellmeister.muellmeister.AltkleiderFragment"
+        android:label="@string/altkleider"
+        tools:layout="@layout/fragment_altkleider" />
+    <fragment
+        android:id="@+id/fragment_mehrweg"
+        android:name="com.muellmeister.muellmeister.MehrwegFragment"
+        android:label="@string/mehrweg"
+        tools:layout="@layout/fragment_mehrweg" />
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.muellmeister.muellmeister.SettingsFragment"
+        android:label="Einstellungen" />
+    <fragment
+        android:id="@+id/batterienFragment"
+        android:name="com.muellmeister.muellmeister.BatterienFragment"
+        android:label="@string/batterien"
+        tools:layout="@layout/fragment_batterien" />
+    <fragment
+        android:id="@+id/nav_scanner"
+        android:name="com.muellmeister.muellmeister.ScannerFragment"
+        android:label="Scanner"
+        tools:layout="@layout/fragment_scanner">
+        <action
+            android:id="@+id/action_nav_scanner_to_resultFragment"
+            app:destination="@id/resultFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/resultFragment"
+        android:name="com.muellmeister.muellmeister.resultFragment"
+        android:label="@string/scanergebnis"
+        tools:layout="@layout/fragment_result">
+        <action
+            android:id="@+id/action_resultFragment_to_nav_scanner"
+            app:destination="@id/nav_scanner" />
+        <action
+            android:id="@+id/action_resultFragment_to_gelbFragment"
+            app:destination="@id/gelbFragment" />
+        <action
+            android:id="@+id/action_resultFragment_to_restFragment"
+            app:destination="@id/restFragment" />
+        <action
+            android:id="@+id/action_resultFragment_to_papierFragment"
+            app:destination="@id/papierFragment" />
+        <action
+            android:id="@+id/action_resultFragment_to_glasFragment"
+            app:destination="@id/glasFragment" />
+        <action
+            android:id="@+id/action_resultFragment_to_mehrwegFragment"
+            app:destination="@id/fragment_mehrweg" />
+        <action
+            android:id="@+id/action_resultFragment_to_nav_tonnen"
+            app:destination="@id/nav_tonnen" />
+    </fragment>
+
+</navigation>
